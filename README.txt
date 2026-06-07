@@ -1,3 +1,11 @@
+PENTING!!!!
+
+TAMBAHAKAN PDF YANG KURANG YAITU :
+- kelas_4_ilmu_pengetahuan_sosial_budi_sutrisno_daimatu_rokhmah_sukadi_sri_lestari_bustanul_arifin
+- kelas_6_ilmu_pengetahuan_alam_dan_sosial_amalia_fitri
+
+TIDAK BISA DI PUSH DI REPO KARENA TERLALU BESAR
+
 Cara menggunakan :
 
 * pastikan versi python 3.12.0
